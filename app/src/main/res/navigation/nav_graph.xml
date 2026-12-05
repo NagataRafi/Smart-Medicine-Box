@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.nagata.smartmedicinebox.ui.auth.SplashFragment"
+        android:label="Splash" />
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.nagata.smartmedicinebox.ui.auth.RegisterFragment"
+        android:label="Buat Akun Baru" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nagata.smartmedicinebox.ui.auth.LoginFragment"
+        android:label="Masuk" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.HomeFragment"
+        android:label="Beranda" />
+
+    <fragment
+        android:id="@+id/medicationsFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.MedicationsFragment"
+        android:label="Daftar Obat" />
+
+    <fragment
+        android:id="@+id/medicationDetailFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.MedicationDetailFragment"
+        android:label="Detail Obat" />
+
+    <fragment
+        android:id="@+id/editMedicationFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.EditMedicationFragment"
+        android:label="Edit Obat" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.HistoryFragment"
+        android:label="Riwayat Obat" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.NotificationsFragment"
+        android:label="Notifikasi" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nagata.smartmedicinebox.ui.main.ProfileFragment"
+        android:label="Profil" />
+
+</navigation>
