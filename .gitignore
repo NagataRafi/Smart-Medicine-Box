@@ -1,0 +1,21 @@
+# Gradle & Android Studio
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+captures/
+.navigation/
+local.properties
+.cxx/
+
+# Firebase & Secrets
+app/google-services.json
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+keystore-credentials.txt
+*.apk
+*.aab
+release/

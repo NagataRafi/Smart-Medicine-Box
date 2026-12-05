@@ -1,0 +1,3 @@
+# Keep Firebase Realtime Database model classes
+-keep class com.nagata.smartmedicinebox.model.** { *; }
+-keepattributes Signature
