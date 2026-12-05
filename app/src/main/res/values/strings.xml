@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Smart Medicine Box</string>
+    <string name="splash_tagline">Minum obat tepat waktu,\nhidup lebih tenang.</string>
+    <string name="btn_start">Mulai</string>
+    <string name="already_have_account_login">Sudah punya akun? Masuk</string>
+    <string name="already_have_account_login_here">Sudah punya akun? Masuk di sini</string>
+    <string name="btn_back">Kembali</string>
+    <string name="title_register">Buat Akun Baru</string>
+    <string name="title_login">Masuk</string>
+    <string name="btn_register">Daftar</string>
+    <string name="btn_login">Masuk</string>
+    <string name="create_new_account">Buat akun baru</string>
+    <string name="no_internet">Tidak ada internet</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_meds">Obat</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_profile">Profil</string>
+    <string name="notif_label">Notifikasi</string>
+    <string name="status_taken">Sudah diambil</string>
+    <string name="status_missed">Belum diambil</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_logout">Keluar</string>
+</resources>

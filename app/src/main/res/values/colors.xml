@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- FigCraft Primary & Background Palette -->
+    <color name="primary_teal">#FF0A5C56</color>
+    <color name="primary_teal_pressed">#FF074540</color>
+    <color name="accent_teal">#FF4B9E96</color>
+    <color name="mint_bg_start">#FFE6F7F5</color>
+    <color name="mint_bg_end">#FFBCEAE4</color>
+    <color name="soft_teal_bg">#FFDDF3F0</color>
+    <color name="soft_teal_chip">#FFB2DFDB</color>
+
+    <!-- High-Contrast Text (>= 7:1 on white/mint) -->
+    <color name="text_primary">#FF0D2B2A</color>
+    <color name="text_secondary">#FF1B4341</color>
+    <color name="track_gray">#FFE2E8F0</color>
+
+    <!-- Status Colors (Taken & Missed) -->
+    <color name="status_taken_bg">#FFDCFCE7</color>
+    <color name="status_taken_border">#FF22C55E</color>
+    <color name="status_taken_text">#FF14532D</color>
+
+    <color name="status_missed_bg">#FFFFEDD5</color>
+    <color name="status_missed_border">#FFEA580C</color>
+    <color name="status_missed_text">#FF7C2D12</color>
+
+    <!-- 6 Compartment (Sekat) Colors -->
+    <color name="slot_1_red">#FFD32F2F</color>
+    <color name="slot_1_red_bg">#FFFEE2E2</color>
+    <color name="slot_1_red_text">#FF991B1B</color>
+
+    <color name="slot_2_blue">#FF1565C0</color>
+    <color name="slot_2_blue_bg">#FFDBEAFE</color>
+    <color name="slot_2_blue_text">#FF1E40AF</color>
+
+    <color name="slot_3_yellow">#FFD97706</color>
+    <color name="slot_3_yellow_bg">#FFFEF3C7</color>
+    <color name="slot_3_yellow_text">#FF92400E</color>
+
+    <color name="slot_4_purple">#FF6A1B9A</color>
+    <color name="slot_4_purple_bg">#FFF3E8FF</color>
+    <color name="slot_4_purple_text">#FF6B21A8</color>
+
+    <color name="slot_5_green">#FF1B7F46</color>
+    <color name="slot_5_green_bg">#FFDCFCE7</color>
+    <color name="slot_5_green_text">#FF14532D</color>
+
+    <color name="slot_6_orange">#FFD84315</color>
+    <color name="slot_6_orange_bg">#FFFFEDD5</color>
+    <color name="slot_6_orange_text">#FF9A3412</color>
+
+    <color name="badge_red">#FFD32F2F</color>
+</resources>
